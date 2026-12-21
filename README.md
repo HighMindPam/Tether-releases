@@ -18,7 +18,7 @@ Länken pekar alltid på den senaste versionen. Tidigare versioner finns under
 
 Appen är signerad och granskad av Apple, så den öppnas utan varningar.
 
-Kräver en Mac med Apple-processor (M1 eller senare).
+Fungerar på alla Mac med macOS 11 Big Sur eller senare, både med Apple-processor (M1 och senare) och med Intel-processor. Det är samma nedladdning för båda.
 
 ## Uppdatera
 
